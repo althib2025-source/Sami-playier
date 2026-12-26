@@ -1,0 +1,13 @@
+# Rust build artifacts
+rust-core/target/
+app/src/main/jniLibs/
+
+# Android / Gradle build artifacts
+.gradle/
+build/
+app/build/
+local.properties
+*.iml
+.idea/
+.DS_Store
+RustPlay-Android.apk
