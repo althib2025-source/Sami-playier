@@ -1,0 +1,18 @@
+[package]
+name = "rust_video_core"
+version = "1.0.0"
+edition = "2021"
+description = "High-performance native Rust video core engine for RustPlay Android"
+
+[lib]
+name = "rust_video_core"
+crate-type = ["cdylib"]
+
+[dependencies]
+jni = "0.21.1"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = true
